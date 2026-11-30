@@ -1,0 +1,3 @@
+Word File Lock
+Excel File Lock
+Activity -Track [Notepad]
